@@ -1,0 +1,24 @@
+.app {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px;
+}
+.card {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: var(--radius);
+  padding: 16px;
+}
+.row { display: flex; gap: 12px; align-items: center; }
+button {
+  background: var(--color-accent);
+  color: #0b1020;
+  border: 0;
+  border-radius: var(--radius);
+  padding: 8px 12px;
+  cursor: pointer;
+}
+button:disabled {
+  background: var(--color-muted);
+  cursor: not-allowed;
+}

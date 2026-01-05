@@ -1,0 +1,93 @@
+.pricing {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 32px 20px 48px;
+}
+
+.pricing__title {
+    font-size: clamp(1.5rem, 1.2rem + 1.5vw, 2rem);
+    font-weight: 800;
+    margin: 0 0 16px;
+}
+
+.pricing__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+/* Card base */
+.pricing__card {
+    --plan-color: var(--color-accent);
+    background: rgba(255, 255, 255, 0.03);
+    border: 2px solid var(--plan-color);
+    border-radius: var(--radius);
+    min-height: 260px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 22px;
+}
+
+.pricing__head { text-align: left; }
+.pricing__plan {
+    margin: 0 0 8px;
+    font-weight: 800;
+    font-size: 1.5rem;
+    color: var(--plan-color);
+}
+
+.pricing__price {
+    margin: 0 0 10px;
+    font-weight: 800;
+    font-size: 1.75rem;
+    color: var(--color-fg);
+}
+.pricing__currency { margin-right: 4px; }
+.pricing__per {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--color-muted);
+}
+
+/* “Save 17%” badge */
+.pricing__badge {
+    display: inline-block;
+    font-weight: 800;
+    background: #ec4899;  /* pink */
+    color: #fff;
+    border-radius: 999px;
+    padding: 4px 10px;
+}
+
+/* CTA */
+.pricing__cta { margin-top: 16px; }
+.pricing__btn {
+    width: 100%;
+    border: 0;
+    color: #0b1020;
+    font-weight: 800;
+    font-size: 1.25rem;
+    padding: 14px 16px;
+    border-radius: var(--radius);
+    cursor: pointer;
+    background: var(--plan-color);
+}
+
+/* Plan color variants */
+.pricing__card--monthly,
+.pricing__btn--monthly { --plan-color: #72be2f; } /* green */
+
+.pricing__card--yearly,
+.pricing__btn--yearly { --plan-color: #f59e0b; }  /* orange */
+
+.pricing__card--school,
+.pricing__btn--school { --plan-color: #1e90ff; }  /* blue */
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .pricing__grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+    .pricing__grid { grid-template-columns: 1fr; }
+}
